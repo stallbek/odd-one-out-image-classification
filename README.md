@@ -9,6 +9,8 @@ Identify the one image that differs in a group of five. A shared CNN encodes eac
 | Logistic regression | 21.00% |
 | Relational CNN (24,649 trainable parameters) | 73.20% |
 
+Our team ranked in the **top 10% among teams in our cohort**.
+
 ## Run the notebook
 
 1. Install the Python dependencies with `python -m pip install -r requirements.txt`.
